@@ -10,6 +10,7 @@
 * [[Porting your code to NLTK 3.0]]
 * [[Installing Third-Party Software]]
 * [[Third-Party Documentation]]
+* [[Stanford CoreNLP API in NLTK]]
 * [[Articles about NLTK]]
 * [http://nltk.org/book Natural Language Processing with Python, by Steven Bird, Ewan Klein, and Edward Loper]
 * [https://www.packtpub.com/application-development/python-3-text-processing-nltk-3-cookbook Python 3 Text Processing with NLTK 3 Cookbook, by Jacob Perkins]
