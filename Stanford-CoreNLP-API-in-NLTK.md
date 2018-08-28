@@ -235,8 +235,7 @@ In Python:
 
 ----
 
-What's Next?
-====
+# What's Next?
 
 If you're up for a challenge, there are other tools not wrapped in the `nltk.parse.corenlp`:
 
