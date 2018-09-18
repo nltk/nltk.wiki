@@ -131,10 +131,12 @@ In Python:
 >>> text = u'انا حامل'
 
 # Parser.
->>> parser.parse(text)
-<list_iterator object at 0x7fb5e5d27550>
->>> list(parser.parse(text))
-[Tree('ROOT', [Tree('S', [Tree('NP', [Tree('PRP', ['ا'])]), Tree('SBAR', [Tree('IN', ['ن']), Tree('S', [Tree('VP', [Tree('PRP', ['ا']), Tree('NP', [Tree('NN', ['ح']), Tree('SBAR', [Tree('IN', ['ا']), Tree('S', [Tree('VP', [Tree('NN', ['م']), Tree('PP', [Tree('IN', ['ل'])])])])])])])])])])])]
+>>> parser.raw_parse(text)
+<list_iterator object at 0x7f0d894c9940>
+>>> list(parser.raw_parse(text))
+[Tree('ROOT', [Tree('S', [Tree('NP', [Tree('PRP', ['انا'])]), Tree('NP', [Tree('NN', ['حامل'])])])])]
+>>> list(parser.parse(parser.tokenize(text)))
+[Tree('ROOT', [Tree('S', [Tree('NP', [Tree('PRP', ['انا'])]), Tree('NP', [Tree('NN', ['حامل'])])])])]
 
 # Tokenizer / Segmenter.
 >>> list(parser.tokenize(text))
