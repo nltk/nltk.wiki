@@ -3,8 +3,9 @@ As of NLTK v3.3, users should **avoid** the Stanford NER or POS taggers from `nl
 Instead use the new `nltk.parse.corenlp.CoreNLPParser` API (Thanks to [@dimazest](https://github.com/dimazest) and [@artiemq](https://github.com/artiemq)!!)
 
 ```
-pip3 install -U nltk # Make sure is >=3.3
+pip3 install -U nltk # Make sure the version is  at least 3.3.
 ```
+(It's usually a good practice to use the latest version of the software, especially when you are starting a new project.)
 
 Then download the necessary CoreNLP packages:
 
@@ -46,6 +47,8 @@ java -mx4g -cp "*" edu.stanford.nlp.pipeline.StanfordCoreNLPServer \
 -preload tokenize,ssplit,pos,lemma,ner,parse,depparse \
 -status_port 9000 -port 9000 -timeout 15000 & 
 ```
+
+Refer to the [Stanford CorenNLP project documentation](https://stanfordnlp.github.io/CoreNLP/cmdline.html) for the options, as you might need to adopt them to your specific needs. For example, when large pieces of text are processed you might need to increase the timeout option.
 
 Then in Python:
 
