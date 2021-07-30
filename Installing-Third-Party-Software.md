@@ -67,7 +67,7 @@ To install
 
 ## Senna for Various NLP Tasks
 To install 
-* Download & extract the Senna files: http://ml.nec-labs.com/senna/
+* Download & extract the Senna files: https://ronan.collobert.com/senna/
 * Set the environment variable `SENNA` to point to the senna directory. NLTK searches for the binary executable files via this environment variable, but the directory path can also be passed to the `nltk.tag.senna.SennaTagger` class via the `senna_path` argument.
 
 ## CRFSuite for CRF Tagger
