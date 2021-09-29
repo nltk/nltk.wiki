@@ -18,8 +18,8 @@ possible.  We published the NLTK book in 2009 and have decided not to produce a 
 We plan to support the toolkit while the book is in active 
 use, and while the developers are employed in NLP research and teaching.
 Bug reports will be dealt with as quickly as possible. 
-</blockquote><li><b>Why is Python giving me a syntax error when I use NLTK?</b> </li><blockquote>NLTK requires Python 3.5 or later.  If you use an earlier 
-version of Python you will see many syntax errors.<br /></blockquote>
+</blockquote><li><b>Why is Python giving me a syntax error when I use NLTK?</b> </li><blockquote>The newest version of NLTK requires Python 3.6 or later.  If you use an earlier 
+version of Python you might see many syntax errors.<br /></blockquote>
 <li><b>What is the difference between NLTK and NLTK-Lite?</b> </li><blockquote>In mid-2005, the NLTK developers created a 
 lightweight version of NLTK called NLTK-Lite. NLTK-Lite was 
 simpler and faster than NLTK at that time. As of version 0.9, NLTK-Lite 
