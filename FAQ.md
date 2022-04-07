@@ -12,13 +12,13 @@ The corpora are distributed under various licenses, as documented in their respe
 as much detail as possible.  Please include a code sample that 
 permits us to replicate the problem. </blockquote>
 <li><b>How can I contribute to NLTK development?</b></li><blockquote>New contributions are always welcome. Please consult the <a href="https://github.com/nltk/nltk/wiki#development">list of development priorities</a> and the <a href="https://github.com/nltk/nltk/issues">issue tracker</a> and submit a pull request. If you have particular expertise to offer, or new functionality to propose, please describe it on the <a href="https://groups.google.com/forum/#!forum/nltk-dev">nltk-dev mailing list</a>.</blockquote>
-<li><b>What data sources does NLTK use and how can more be added?</b></li><blockquote>Dozens of corpora are available for use with NLTK (see the list of <a href="http://nltk.org/nltk_data/">available datasets</a>, and the <a href="http://nltk.org/howto/">Corpus HOWTO</a>).  NLTK can be interfaced to other corpora; for instructions see section 2.1 of the <a href="http://nltk.org/book/ch02.html">NLTK book</a>, and consult the code in the <a href="https://github.com/nltk/nltk/tree/master/nltk/corpus/reader">corpus module</a>.  Requests for advice in developing corpus readers for new formats should be posted to the <a href="http://groups.google.com/group/nltk-dev">nltk-dev mailing list</a>.  Completed corpus readers should be submitted via the <a href="http://code.google.com/p/nltk/issues/list" rel="nofollow">Issue Tracker</a>.  Please specify the location of the corpus and whether it can be redistributed with NLTK.</blockquote>
+<li><b>What data sources does NLTK use and how can more be added?</b></li><blockquote>Dozens of corpora are available for use with NLTK (see the list of <a href="https://www.nltk.org/nltk_data/">available datasets</a>, and the <a href="https://www.nltk.org/howto/corpus.html">Corpus HOWTO</a>).  NLTK can be interfaced to other corpora; for instructions see section 2.1 of the <a href="https://www.nltk.org/book/ch02.html">NLTK book</a>, and consult the code in the <a href="https://github.com/nltk/nltk/tree/develop/nltk/corpus/reader">corpus module</a>.  Requests for advice in developing corpus readers for new formats should be posted to the <a href="http://groups.google.com/group/nltk-dev">nltk-dev mailing list</a>.  Completed corpus readers should be submitted via the <a href="https://github.com/nltk/nltk/issues" rel="nofollow">Issue Tracker</a>.  Please specify the location of the corpus and whether it can be redistributed with NLTK.</blockquote>
 <li><b>I'm planning some long-term research using NLTK; how long is the toolkit going to be supported?</b> </li><blockquote>We plan to continue supporting the toolkit for as long as 
 possible.  We published the NLTK book in 2009 and have decided not to produce a second edition as originally planned.
 We plan to support the toolkit while the book is in active 
 use, and while the developers are employed in NLP research and teaching.
 Bug reports will be dealt with as quickly as possible. 
-</blockquote><li><b>Why is Python giving me a syntax error when I use NLTK?</b> </li><blockquote>The newest version of NLTK requires Python 3.6 or later.  If you use an earlier 
+</blockquote><li><b>Why is Python giving me a syntax error when I use NLTK?</b> </li><blockquote>The newest version of NLTK requires Python 3.7 or later.  If you use an earlier 
 version of Python you might see many syntax errors.<br /></blockquote>
 <li><b>What is the difference between NLTK and NLTK-Lite?</b> </li><blockquote>In mid-2005, the NLTK developers created a 
 lightweight version of NLTK called NLTK-Lite. NLTK-Lite was 
@@ -32,7 +32,7 @@ program in NLTK.  Once it reached version 1.0 (in mid 2009),
 NLTK-Lite took over the original NLTK name and became NLTK 
 2.0. 
 </blockquote><li><b>How can I install NLTK from the source code repository?</b> </li><blockquote>Most users should install NLTK from a distribution.  Please see 
-the <a href="http://nltk.org/install.html">installation instructions</a>.  However, if you need 
+the <a href="https://www.nltk.org/install.html">installation instructions</a>.  However, if you need 
 an up-to-the-minute version, then you will have to install NLTK 
 from the <a href="https://github.com/nltk/nltk">source repository</a>. 
 Once you've downloaded this, you'll need to run the 
@@ -58,5 +58,5 @@ and both began work on it right away.  Here is the
 that appeared in September 2001. 
 </blockquote>
 <li><b>If I just "use" NLTK using import statements in Python, am I obliged to publish my source code as well?</b> </li><blockquote>No, there is no such obligation.  You can use and modify NLTK without making any code available (see question 1).</blockquote>
-<li><b>What is Natural Language Processing?</b> </li><blockquote>Please see our <a href="http://nltk.org/book/">book</a>, or <a href="http://en.wikipedia.org/wiki/Natural_language_processing" rel="nofollow">http://en.wikipedia.org/wiki/Natural_language_processing</a>
+<li><b>What is Natural Language Processing?</b> </li><blockquote>Please see our <a href="https://www.nltk.org/book/">book</a>, or <a href="http://en.wikipedia.org/wiki/Natural_language_processing" rel="nofollow">http://en.wikipedia.org/wiki/Natural_language_processing</a>
 </blockquote></ol>
