@@ -1,15 +1,15 @@
 <dl>
-<dt><a href="http://code.google.com/p/nltk/source/browse/trunk/nltk/papers/iwcs-08/sem.pdf">An Extensible Toolkit for Computational Semantics</a></dt>
+<dt><a href="https://aclanthology.org/W09-3712.pdf">An Extensible Toolkit for Computational Semantics</a></dt>
 <dd>Dan Garrette and Ewan Klein. <i>Proceedings of the Eighth International Conference on Computational Semantics</i>,Tilburg University, Netherlands, January 2009.
 </dd>
 </dl>
 <dl>
-<dt><a href="http://aclweb.org/anthology-new/W/W08/W08-0208.pdf" rel="nofollow" title="http://aclweb.org/anthology-new/W/W08/W08-0208.pdf">Multidisciplinary instruction with the Natural Language Toolkit</a>
+<dt><a href="https://aclanthology.org/W08-0208.pdf" rel="nofollow" title="https://aclanthology.org/W08-0208.pdf">Multidisciplinary instruction with the Natural Language Toolkit</a>
 </dt>
 <dd> Steven Bird, Ewan Klein, Edward Loper, and Jason Baldridge.  <i>Proceedings of the Third Workshop on Issues in Teaching Computational Linguistics</i>, Columbus, Ohio, USA, June 2008.
 </dd>
 </dl>
-<dl><dt> <a href="http://aclweb.org/anthology-new/W/W08/W08-0209.pdf" rel="nofollow" title="http://aclweb.org/anthology-new/W/W08/W08-0209.pdf">Combining Open-Source with Research to Re-engineer a Hands-on Introductory NLP Course</a>
+<dl><dt> <a href="https://aclanthology.org/W08-0209.pdf" rel="nofollow" title="https://aclanthology.org/W08-0209.pdf">Combining Open-Source with Research to Re-engineer a Hands-on Introductory NLP Course</a>
 </dt>
 <dd> Nitin Madnani and Bonnie Dorr.  <i>Proceedings of the Third Workshop on Issues in Teaching Computational Linguistics</i>, Columbus, Ohio, USA, June 2008.
 </dd>
@@ -24,12 +24,12 @@
 <dd> Ewan Klein. <i>Proceedings of the Australasian Language Technology Workshop</i> Sydney, Australia. November/December 2006.
 </dd>
 </dl>
-<dl><dt> <a href="http://eprints.infodiv.unimelb.edu.au/archive/00001453/01/icon-05.pdf" rel="nofollow" title="http://eprints.infodiv.unimelb.edu.au/archive/00001453/01/icon-05.pdf">NLTK-Lite: Efficient Scripting for Natural Language Processing</a>
+<dl><dt> <a href="https://hdl.handle.net/11343/34057" rel="nofollow" title="https://hdl.handle.net/11343/34057">NLTK-Lite: Efficient Scripting for Natural Language Processing</a>
 </dt>
 <dd> Steven Bird. <i>Proceedings of the 4th International Conference on Natural Language Processing (ICON).</i> pp 11-18, Kanpur, India. New Delhi: Allied Publishers. December 2005.
 </dd>
 </dl>
-<dl><dt> <a href="http://eprints.infodiv.unimelb.edu.au/archive/00001448/01/nltk.pdf" rel="nofollow" title="http://eprints.infodiv.unimelb.edu.au/archive/00001448/01/nltk.pdf">NLTK: The Natural Language Toolkit</a>
+<dl><dt> <a href="https://aclanthology.org/P04-3031.pdf" rel="nofollow" title="https://aclanthology.org/P04-3031.pdf">NLTK: The Natural Language Toolkit</a>
 </dt>
 <dd> Steven Bird and Edward Loper. <i>Proceedings of the ACL demonstration session.</i> pp 214-217, Barcelona, Association for Computational Linguistics, July 2004.
 </dd>
@@ -49,7 +49,7 @@ Language Processing and Computational Linguistics</i>, pp 62-69, Philadelphia, A
 <dd> Stuart Robinson, Max Planck Institute for Psycholinguistics, Nijmegen
 </dd>
 </dl>
-<dl><dt> <!-- stopped working: href="http://www-106.ibm.com/developerworks/linux/library/l-cpnltk.html" rel="nofollow" title="http://www-106.ibm.com/developerworks/linux/library/l-cpnltk.html" -->Charming Python: Get started with the Natural Language Toolkit (IBM Developerworks)
+<dl><dt> <a href="https://gnosis.cx/publish/programming/charming_python_b18.html" rel="nofollow" title="https://gnosis.cx/publish/programming/charming_python_b18.html">Charming Python: Get started with the Natural Language Toolkit</a> (IBM Developerworks)
 </dt>
 <dd> David Mertz, Gnosis Software Inc
 </dd>
