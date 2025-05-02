@@ -25,6 +25,7 @@ To add a corpus to NLTK, please follow these steps:
   * https://github.com/nltk/nltk_data/issues/new
   * include the corpus name in the title
   * identify the source of the corpus (e.g. a URL)
+  * NEW: provide clear rationale: why is this corpus sufficiently useful and notable to be included in NLTK/
   * suggest an NLTK name for the corpus (a short string, use underscore to separate multiple words, cf [existing names](https://github.com/nltk/nltk_data/tree/gh-pages/packages/corpora))
   * identify an existing corpus reader for the corpus, or else explain how you plan to create one
   * document the fact that the corpus is freely redistributable (e.g. available under a Creative Commons ShareAlike license; or invite its creator to add a comment via the issue tracker).
