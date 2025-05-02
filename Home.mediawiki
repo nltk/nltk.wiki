@@ -21,15 +21,3 @@
 * [[Developers Guide]]
 * [[Integration Testing]]
 * [[Adding a Corpus]]
-* [[Book Development]]
-* [[Dependency Parsing]]
-* [[Machine Translation]]
-* [[Semantic Role Labeling]]
-* [[Semantic Parsing]]
-* [[Sentiment Analysis]]
-* [[Topic Modeling]]
-* [[Twitter Processing]]
-
-== Pages to be incorporated here ==
-
-* [https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=1140248 Support NLTK development by donating]
